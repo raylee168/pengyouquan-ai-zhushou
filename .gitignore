@@ -3,6 +3,8 @@ frontend/node_modules/
 frontend/dist/
 frontend/tsconfig.tsbuildinfo
 backend/data/
+.env
+.env.local
 .pytest_cache/
 __pycache__/
 *.pyc
