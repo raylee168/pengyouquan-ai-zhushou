@@ -507,6 +507,11 @@ def get_profile() -> dict[str, Any]:
     return {"user": user_profile()}
 
 
+@app.get("/api/system/health")
+def health() -> dict[str, str]:
+    return {"status": "ok", "database": DB_BACKEND}
+
+
 @app.get("/api/plans")
 def get_plans() -> dict[str, Any]:
     return {"plans": list(PLANS.values())}
